@@ -4,75 +4,252 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pablo Borghini | Arte y Literatura</title>
-<meta name="description" content="Web oficial de Pablo Borghini. Descubre sus láminas de arte numeradas y firmadas, libros y publicaciones.">
+
+<title>Pablo Borghini | Artista y escritor</title>
+
+<meta name="description" content="Web oficial de Pablo Borghini. Descubre sus obras de arte, láminas numeradas y firmadas, catálogo Desarraigo y libros.">
 <meta name="author" content="Pablo Borghini">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f1ece2">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f1ece2;color:#29231f;font-family:Georgia,serif}
-header{text-align:center;padding:65px 20px 45px}
-h1{font-size:clamp(35px,7vw,65px);letter-spacing:5px;margin:0}
-header p{letter-spacing:4px;font:12px Arial,sans-serif;margin-top:18px}
-nav{text-align:center;padding:18px;border-top:1px solid #c9bdae;border-bottom:1px solid #c9bdae}
-nav a{color:#29231f;text-decoration:none;margin:0 16px;font:12px Arial,sans-serif;letter-spacing:2px}
-section{max-width:1000px;margin:65px auto;padding:0 24px}
-h2{text-align:center;font-size:30px;font-weight:normal;letter-spacing:3px;margin-bottom:35px}
-.intro{text-align:center;max-width:650px;margin:auto;line-height:1.9}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
-.item{text-align:center;padding:20px;border:1px solid #d5ccbd}
-.item h3{font-weight:normal;font-size:21px}
-.item p{font:13px Arial,sans-serif;line-height:1.7}
-.btn{display:inline-block;background:#542b35;color:white;text-decoration:none;padding:12px 20px;font:11px Arial,sans-serif;letter-spacing:1px;margin-top:10px}
-footer{text-align:center;border-top:1px solid #c9bdae;padding:35px;font:12px Arial,sans-serif;letter-spacing:2px}
-a{transition:opacity .2s}
-a:hover{opacity:.7}
-@media(max-width:500px){nav a{margin:0 7px;font-size:10px}}
+* {
+ box-sizing: border-box;
+}
+
+body {
+ margin: 0;
+ background: #f1ece2;
+ color: #29231f;
+ font-family: Georgia, serif;
+}
+
+header {
+ text-align: center;
+ padding: 75px 20px 55px;
+}
+
+h1 {
+ font-size: clamp(35px, 7vw, 65px);
+ letter-spacing: 5px;
+ margin: 0;
+}
+
+header p {
+ letter-spacing: 4px;
+ font: 12px Arial, sans-serif;
+ margin-top: 20px;
+}
+
+nav {
+ text-align: center;
+ padding: 20px 10px;
+ border-top: 1px solid #c9bdae;
+ border-bottom: 1px solid #c9bdae;
+}
+
+nav a {
+ color: #29231f;
+ text-decoration: none;
+ margin: 0 15px;
+ font: 12px Arial, sans-serif;
+ letter-spacing: 2px;
+}
+
+section {
+ max-width: 1000px;
+ margin: 65px auto;
+ padding: 0 24px;
+}
+
+h2 {
+ text-align: center;
+ font-size: 30px;
+ font-weight: normal;
+ letter-spacing: 3px;
+ margin-bottom: 35px;
+}
+
+.intro {
+ text-align: center;
+ max-width: 700px;
+ margin: auto;
+ line-height: 1.9;
+}
+
+.catalogo {
+ max-width: 650px;
+ margin: 40px auto;
+ padding: 45px 25px;
+ text-align: center;
+ border: 1px solid #c9bdae;
+ background: #e9e1d4;
+}
+
+.catalogo h3 {
+ font-size: 28px;
+ font-weight: normal;
+ letter-spacing: 3px;
+}
+
+.catalogo p {
+ line-height: 1.8;
+}
+
+.btn {
+ display: inline-block;
+ background: #542b35;
+ color: white;
+ text-decoration: none;
+ padding: 16px 27px;
+ margin-top: 20px;
+ font: 12px Arial, sans-serif;
+ letter-spacing: 2px;
+}
+
+.btn:hover {
+ background: #332027;
+}
+
+.grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap: 25px;
+}
+
+.item {
+ text-align: center;
+ padding: 30px 20px;
+ border: 1px solid #d5ccbd;
+}
+
+.item h3 {
+ font-weight: normal;
+ font-size: 22px;
+}
+
+.item p {
+ font: 14px Arial, sans-serif;
+ line-height: 1.8;
+}
+
+footer {
+ text-align: center;
+ border-top: 1px solid #c9bdae;
+ padding: 40px 20px;
+ font: 12px Arial, sans-serif;
+ letter-spacing: 2px;
+}
+
+@media(max-width:500px) {
+ nav a {
+  margin: 0 7px;
+  font-size: 10px;
+ }
+}
 </style>
 </head>
+
 <body>
+
 <header>
 <h1>PABLO BORGHINI</h1>
 <p>ART · BOOKS · CREATION</p>
 </header>
+
 <nav>
 <a href="#arte">ARTE</a>
 <a href="#libros">LIBROS</a>
-<a href="#contacto">CONTACTO</a>
+<a href="#autor">AUTOR</a>
 </nav>
-<section>
-<p class="intro">Bienvenidos al universo creativo de Pablo Borghini. Un espacio dedicado a la obra gráfica, la literatura y las publicaciones.</p>
+
+<section id="inicio">
+<p class="intro">
+Bienvenidos al universo creativo de Pablo Borghini.
+Un espacio dedicado al arte, la obra gráfica,
+la literatura y las publicaciones.
+</p>
 </section>
+
 <section id="arte">
+
 <h2>OBRA GRÁFICA</h2>
-<div style="text-align:center; margin:35px auto;">
-<h3>DESARRAIGO – CATÁLOGO</h3>
-<p>Recorre la galería y descubre mi colección de obra gráfica.</p>
-<a href="./Revista%20Cat%C3%A1logo%20Galer%C3%ADa%20Minimalista%20Blanco.pdf" target="_blank" rel="noopener" class="btn">VISITAR LA GALERÍA</a>
+
+<p class="intro">
+Láminas numeradas y firmadas.
+Obra original con certificado de autenticidad.
+</p>
+
+<div class="catalogo">
+
+<h3>DESARRAIGO</h3>
+
+<p>
+Una colección de arte de Pablo Borghini.
+Edición limitada de 50 ejemplares,
+numerados y firmados.
+</p>
+
+<a class="btn"
+href="./Revista%20Cat%C3%A1logo%20Galer%C3%ADa%20Minimalista%20Blanco.pdf"
+target="_blank"
+rel="noopener">
+VISITAR LA GALERÍA
+</a>
+
+<br>
+
+<a class="btn"
+href="https://www.createdrops.com/pablo-borghini"
+target="_blank"
+rel="noopener">
+COMPRAR LÁMINAS
+</a>
+
 </div>
-<p class="intro">Láminas numeradas y firmadas, con certificado de autenticidad.</p>
-<div class="grid">
-<div class="item">
-<h3>Mis láminas</h3>
-<p>Descubre la colección de obra gráfica.</p>
-<a class="btn" href="https://www.createdrops.com/pablo-borghini" target="_blank" rel="noopener">VER Y COMPRAR</a>
-</div>
-</div>
+
 </section>
+
 <section id="libros">
+
 <h2>LIBROS</h2>
+
 <div class="grid">
+
 <div class="item">
-<h3>Mis publicaciones</h3>
-<p>Libros y obras literarias disponibles.</p>
-<a class="btn" href="https://www.amazon.es/" target="_blank" rel="noopener">VER EN AMAZON</a>
+<h3>Literatura</h3>
+<p>
+Novelas, relatos y publicaciones
+de Pablo Borghini.
+</p>
+<p>Próximamente: catálogo de libros y enlaces de compra.</p>
 </div>
+
 </div>
+
 </section>
-<section id="contacto">
-<h2>CONTACTO</h2>
-<p class="intro">Para consultas sobre obra gráfica, libros y publicaciones.</p>
+
+<section id="autor">
+
+<h2>PABLO BORGHINI</h2>
+
+<p class="intro">
+Artista y escritor.
+Un universo creativo donde conviven
+la imagen, la palabra y la experimentación.
+</p>
+
 </section>
-<footer>PABLO BORGHINI · 2026</footer>
+
+<footer>
+PABLO BORGHINI · ART & BOOKS · 2026
+<br><br>
+<a href="mailto:borghinipablo@gmail.com"
+style="color:#542b35">
+CONTACTO
+</a>
+</footer>
+
 </body>
 </html>
+
